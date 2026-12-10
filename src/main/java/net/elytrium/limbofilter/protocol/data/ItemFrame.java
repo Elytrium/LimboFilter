@@ -57,8 +57,10 @@ public class ItemFrame {
       return 72;
     } else if (protocolVersion.compareTo(ProtocolVersion.MINECRAFT_26_2) <= 0) {
       return 73;
-    } else {
+    } else if (protocolVersion.compareTo(ProtocolVersion.MINECRAFT_26_3) <= 0) {
       return 74;
+    } else {
+      return 76;
     }
   }
 
